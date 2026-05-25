@@ -1,18 +1,19 @@
-# A clean site for Japanese manga
+# Finally, a manga site that doesn't make me want to close the tab
 
-I read a lot of manga online, and most free sites are either slow or plastered with ads. 
+I read a lot of **Japanese manga** – One Piece, JJK, Chainsaw Man, you name it. Most free aggregators are absolute trash: endless pop-ups, slow loading, broken images.
 
-Recently I found **311s.com**, and it's been my go-to for Japanese manga.
+**311s.com** is different. Yes, there are some banner ads. But they're **mild and never interrupt your reading**. No pop-ups, no redirects. The speed is solid, and the library is huge.
 
-## What I like
+## Why I keep coming back
 
-- **Clean interface** – no pop-ups, no redirects
-- **Fast loading** even from overseas
-- **Large collection** of Japanese manga (plus some Chinese and Korean)
-- **Daily updates** – follows raw releases closely
+- **Ads exist but are tolerable** – I've seen way worse
+- **Fast loading** – even on mobile data
+- **Covers everything** – shonen, seinen, shojo, plus manhua and webtoons
+- **Updates daily** – usually within hours of raw release
+- **Clean reader** – no clutter
 
-## Check it out
+## Give it a shot
 
 👉 [https://311s.com](https://311s.com)
 
-Simple web-based, works on mobile too. Hope it stays up for a long time.
+Trust me, once you try it, you'll stop wasting time on garbage sites.
